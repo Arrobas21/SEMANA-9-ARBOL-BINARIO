@@ -1,0 +1,7 @@
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\bin\Debug\ÁRBOL_BÚSQUEDA_BINARIA.exe.config
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\bin\Debug\ÁRBOL_BÚSQUEDA_BINARIA.exe
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\bin\Debug\ÁRBOL_BÚSQUEDA_BINARIA.pdb
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\obj\Debug\ÁRBOL_BÚSQUEDA_BINARIA.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\obj\Debug\ÁRBOL_BÚSQUEDA_BINARIA.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\obj\Debug\ÁRBOL_BÚSQUEDA_BINARIA.exe
+C:\Users\USER\Desktop\Reforzamiento\ÁRBOL_BÚSQUEDA_BINARIA\obj\Debug\ÁRBOL_BÚSQUEDA_BINARIA.pdb

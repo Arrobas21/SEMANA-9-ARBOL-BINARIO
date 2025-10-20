@@ -1,0 +1,11 @@
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\bin\Debug\Arbol_Binario_sm2.exe.config
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\bin\Debug\Arbol_Binario_sm2.exe
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\bin\Debug\Arbol_Binario_sm2.pdb
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.Form1.resources
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.Properties.Resources.resources
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.csproj.GenerateResource.cache
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.exe
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.pdb
+C:\Users\UPN\Documents\ED-10710\Arbol_Binario_sm2\Arbol_Binario_sm2\obj\Debug\Arbol_Binario_sm2.exe.config
